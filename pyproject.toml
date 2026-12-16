@@ -1,0 +1,22 @@
+[project]
+name = "proj1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "ElaaElkorbi", email = "elkorbielaa@gmail.com" }
+]
+requires-python = ">=3.8"
+dependencies = [
+    "openai>=2.2.0",
+    "pypdf2>=3.0.1",
+    "python-dotenv>=1.0.1",
+    "streamlit>=1.40.1",
+]
+
+[project.scripts]
+proj1 = "proj1:main"
+
+[build-system]
+requires = ["uv_build>=0.13.16,<0.14.0"]
+build-backend = "uv_build"
